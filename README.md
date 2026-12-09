@@ -31,11 +31,21 @@
 - Preview supported assets with the optional built-in 3D viewer.
 - Keep user data local, without accounts, advertising, or telemetry.
 
+## New in v0.48.1
+
+- **Storage overview:** inspect the space used by 3D previews, temporary files, the mod library, and 3D support. Clear preview and temporary caches from Settings.
+- **Game-based character catalog:** read character and skin IDs from the installed game. Existing catalogs remain available as a fallback, with entries merged by ID.
+- **Updated icons:** refreshed recent character and skin icons, including Nightcrawler and Thing, and removed Hive from the character list.
+- **Easier mod updates:** update an existing variation or add-on from the details header or its component row. Keep the mod's name, tags, images, component settings, and previous version history.
+- **IoStore encryption repair:** detect encrypted packages and repack them without encryption using retoc-rivals-cli. Original files are preserved in the private library before replacement.
+- **Smaller 3D cache:** preview textures are limited to 2048 pixels, with a 5 GB cache budget and removal of older or orphaned conversions.
+- **Refined details header:** grouped actions and a clearer **Correct path** label.
+
 ## Download
 
 The recommended way to use CrabVault is through the official installer on the
 [Releases page](https://github.com/CrabbedSquare8/CrabVault-Releases/releases).
-Release notes and integrity checksums are published alongside each version.
+Choose the **setup.exe** for guided installation, the **windows-x64.zip** for a portable copy, or the **third-party-sources.zip** for corresponding dependency source code. Release notes describe the changes in each version.
 
 > [!NOTE]
 > Windows SmartScreen may show a warning because current releases are not
